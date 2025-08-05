@@ -1,0 +1,28 @@
+python -m venv venv
+venv\Scripts\activate     # On Windows
+# OR
+source venv/bin/activate  # On macOS/Linux
+
+pip install -r requirements.txt
+python main.py (run in terminal)
+
+output
+-------
+Enter subtotal: 4000
+Enter tax rate (e.g., 0.18 for 18%): 0.18
+
+Invoice Summary
+---------------
+Subtotal: ₹4000.0
+Tax:      ₹720.0
+Total:    ₹4720.0
+
+run pytest (in terminal)
+It should show:
+---------------
+================== test session ==================
+collected 1 item
+
+tests/test_core.py .                              [100%]
+
+================== 1 passed ======================
